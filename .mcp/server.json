@@ -1,0 +1,8 @@
+{
+  "name": "see-sharp-mcp",
+  "version": "1.0.0",
+  "description": "Roslyn-powered C# semantic navigation, diagnostics, and type analysis for LLM agents. Supports multiple solutions loaded simultaneously.",
+  "transport": "stdio",
+  "runtime": "dotnet",
+  "entrypoint": "dotnet SeeSharp.Mcp.dll"
+}

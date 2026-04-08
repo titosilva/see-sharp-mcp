@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SeeSharp.Mcp/SeeSharp.Mcp.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SeeSharp.Mcp.Tests/SeeSharp.Mcp.Tests.csproj" />
+  </Folder>
+</Solution>
